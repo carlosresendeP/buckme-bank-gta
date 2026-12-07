@@ -38,20 +38,20 @@ const CARDS = [
     glow: "rgba(150,80,255,0.45)",
   },
   {
-    name: "Black Pro",
+    name: "Premium",
     tag: "O topo de Vice City.",
-    dot: "#d4af5a",
-    src: "/img/card-black.webp",
-    w: 896,
-    h: 1430,
-    desc: "Para quem não pega fila. Salas VIP, concierge pessoal e cashback sem teto, no Brasil e fora dele.",
+    dot: "#e8b84a",
+    src: "/img/card-premium.webp",
+    w: 930,
+    h: 1410,
+    desc: "Para quem não pega fila. Salas VIP, concierge pessoal e o maior cashback da casa, no Brasil e fora dele.",
     specs: [
       ["Cashback", "3%"],
       ["Salas VIP", "Ilimitadas"],
       ["Concierge", "24h"],
     ],
     note: "Disponível somente por convite.",
-    glow: "rgba(212,175,90,0.28)",
+    glow: "rgba(124,58,237,0.42)",
   },
 ];
 

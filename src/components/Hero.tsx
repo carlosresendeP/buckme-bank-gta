@@ -13,7 +13,7 @@ import EmailForm from "./EmailForm";
 const CARDS = [
   { src: "/img/card-lilac.webp", w: 862, h: 1367, cx: 15.5, cy: 74, width: 33, rot: -33, depth: 0.6, z: 1, alt: "Cartão buckme Essencial lilás" },
   { src: "/img/card-purple.webp", w: 863, h: 1373, cx: 85.5, cy: 74, width: 33, rot: 31, depth: 0.6, z: 1, alt: "Cartão buckme Neon roxo" },
-  { src: "/img/card-black.webp", w: 896, h: 1430, cx: 51, cy: 76, width: 40, rot: 5.5, depth: 1, z: 2, alt: "Cartão buckme Black Pro" },
+  { src: "/img/card-premium.webp", w: 930, h: 1410, cx: 51, cy: 76, width: 40, rot: 5.5, depth: 1, z: 2, alt: "Cartão buckme Premium roxo escuro" },
 ];
 
 export default function Hero() {
